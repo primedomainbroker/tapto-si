@@ -25,3 +25,6 @@ A five letter .si domain for a simple idea: you tap, an agent that actually unde
 ## Offers
 
 Serious offers by email: primedomainbroker8@gmail.com
+
+
+Also listed on Sedo: https://sedo.com/search/details/?domain=tapto.si
